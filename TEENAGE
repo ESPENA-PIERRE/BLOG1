@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teenage Years - My Life Story</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background:
+                linear-gradient(
+                    rgba(220, 235, 245, 0.85),
+                    rgba(220, 235, 245, 0.85)
+                );
+            background-color: #eaf4fb;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin: 30px 0 0 40px;
+            color: #2d5a7a;
+            text-decoration: underline;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #1a3a4f;
+        }
+
+        header {
+            text-align: center;
+            margin-top: 60px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            color: #2d4a5e;
+            font-size: 42px;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.5px;
+        }
+
+        .post-date {
+            font-size: 14px;
+            color: #4a6f8a;
+        }
+
+        .blogcontainer {
+            border: 2px solid #b7d7ee;
+            padding: 35px;
+            margin: 0 auto 60px;
+            max-width: 900px;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(150, 190, 220, 0.35);
+        }
+
+        .text-wrapper {
+            margin: 0 40px;
+            font-size: 17.5px;
+            color: #4a5f73;
+            font-weight: 300;
+            letter-spacing: 0.3px;
+        }
+
+        .text-wrapper h2 {
+            color: #2d4a5e;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            font-size: 26px;
+        }
+
+        .text-wrapper p {
+            margin-bottom: 24px;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: rgba(183, 215, 238, 0.3);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #2d5a7a;
+            font-weight: 400;
+        }
+
+        footer {
+            text-align: center;
+            margin: 80px 0 30px;
+            font-size: 13px;
+            color: #4a6f8a;
+        }
+    </style>
+</head>
+<body>
+
+<a href="index.html" class="back-link">← Back to Home</a>
+
+<header>
+    <h1>Teenage Years</h1>
+    <div class="post-date">Growing Up Behind Screens</div>
+</header>
+
+<div class="blogcontainer">
+    <div class="text-wrapper">
+
+        <h2>Entering a New Phase</h2>
+        <p>
+            My teenage years were very different from what I expected. I entered this stage without realizing I was a teenager—they just told me, <span class="quote">"Binata kana."</span> Things changed when the pandemic hit. I was in grade 8 when everything suddenly stopped. The world shifted, and so did my life.
+        </p>
+
+        <h2>Life During the Pandemic</h2>
+        <p>
+            I spent most of my teenage years inside the house. My supposed happiest years were spent behind screens. I was in Grade 9 and 10 during the lockdown. Online classes became my new routine. It was hard to adjust at first. I missed seeing my friends and teachers. I missed physically going to school and the after-school hangouts. <span class="highlight">I felt like I was losing moments I could never get back.</span>
+        </p>
+
+        <h2>Finding New Ways to Adapt</h2>
+        <p>
+            Despite the challenges, I learned to adapt. I found ways to stay connected with the people I cared about. I discovered new hobbies and interests while staying at home, including video games, online entertainment, anime, and movies. I also learned more about myself.
+        </p>
+
+        <h2>Lessons in Uncertainty</h2>
+        <p>
+            The pandemic was the laziest part of my life, leaving me inactive and bedridden for two years. It taught me how to handle uncertainty. Even though I did not fully enjoy my teenage years, they helped me grow. I came out stronger and more mature.
+        </p>
+
+        <h2>Building Resilience</h2>
+        <p>
+            Looking back, those years taught me resilience. They showed me that adaptation isn't just survival—it's finding new ways to thrive even when the world feels upside down. My teenage years may not have been what I imagined, but they shaped me in ways I'm still discovering.
+        </p>
+
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Pierre Espeña | All rights reserved.
+</footer>
+
+</body>
+</html>

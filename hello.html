@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Life Story - Pierre Espeña</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        rgba(220,235,245,0.88),
+        rgba(220,235,245,0.88)
+    );
+    color: #4a5f73;
+    scroll-behavior: smooth;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,0.88);
+    border: 2px solid #b7d7ee;
+    border-radius: 18px;
+    padding: 50px;
+    box-shadow: 0 10px 25px rgba(150,190,220,0.35);
+}
+
+header {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    color: #2d4a5e;
+}
+
+header p {
+    font-size: 18px;
+    color: #3a5f7a;
+}
+
+.subtitle {
+    font-size: 15px;
+    font-style: italic;
+    color: #4a6f8a;
+}
+
+.profile-picture {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #b7d7ee;
+    margin: 30px auto;
+    display: block;
+}
+
+nav {
+    margin-top: 30px;
+}
+
+nav a {
+    display: block;
+    margin: 10px 0;
+    color: #2d5a7a;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #2d4a5e;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #2d5a7a;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 13px;
+    color: #4a6f8a;
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    background: #b7d7ee;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<header id="home">
+    <h1>My Life Story</h1>
+    <p>From Childhood to College</p>
+    <div class="subtitle">A Journey Through Time and Growth</div>
+
+    <img src="profile-picture.jpg" class="profile-picture" alt="Pierre Espeña">
+
+    <nav>
+        <a href="#childhood">🏠 Childhood</a>
+        <a href="#teenage">🌱 Teenage Years</a>
+        <a href="#college">🎓 College Life</a>
+        <a href="#career">🎮 Future Career</a>
+    </nav>
+</header>
+
+<!-- CHILDHOOD -->
+<section id="childhood">
+<div class="container">
+<a href="#home" class="back-link">← Back to Home</a>
+<h2>Childhood</h2>
+
+<p>I grew up in Quezon City, surrounded by the familiar noise of Marites and jeepney honks. My childhood was simple and full of outdoor play.</p>
+
+<p>I learned how to ride a bike, earned a permanent scar on my eyebrow, and explored my neighborhood until sunset.</p>
+
+<p>These moments became the foundation of who I am today.</p>
+</div>
+</section>
+
+<!-- TEENAGE -->
+<section id="teenage">
+<div class="container">
+<a href="#home" class="back-link">← Back to Home</a>
+<h2>Teenage Years</h2>
+
+<p>My teenage years were shaped by the pandemic. I spent most of my time behind screens during Grade 9 and 10.</p>
+
+<p>Though I felt like I lost important moments, I learned resilience and adaptation.</p>
+</div>
+</section>
+
+<!-- COLLEGE -->
+<section id="college">
+<div class="container">
+<a href="#home" class="back-link">← Back to Home</a>
+<h2>College Life</h2>
+
+<p>College tested me academically and emotionally. Deadlines, friendships, and heartbreaks shaped my growth.</p>
+
+<p>Moments of success reminded me that hard work pays off.</p>
+</div>
+</section>
+
+<!-- CAREER -->
+<section id="career">
+<div class="container">
+<a href="#home" class="back-link">← Back to Home</a>
+<h2>Future Career</h2>
+
+<p>I chose BSIT because I love games and creating experiences.</p>
+
+<p>I aim to become a game developer and build a balanced, successful life.</p>
+
+<p><strong>Wake up. Kick ass. Repeat.</strong></p>
+</div>
+</section>
+
+<footer>
+&copy; 2026 Pierre Espeña | All rights reserved.
+</footer>
+
+<button id="backToTop">↑</button>
+
+<script>
+const btn = document.getElementById("backToTop");
+window.addEventListener("scroll", () => {
+    btn.style.display = window.scrollY > 400 ? "block" : "none";
+});
+btn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+</script>
+
+</body>
+</html>
